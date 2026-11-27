@@ -12,11 +12,11 @@ Hi! I am **Ananna Saha**, a Computer Science & Engineering graduate from **Unite
 
 **What I am up to right now:**
 
-- 🌱 Deepening my skills in **React.js** and **TypeScript**
-- ⚡ Exploring **Next.js** and modern full stack patterns
-- 🔭 Working on personal projects with the **MERN stack**
-- 🎨 Interested in **UI/UX design** and creating great user experiences
-- 🤝 Actively seeking **internship opportunities** — open to collaborate
+- 🌱 Deepening my skills in **React.js** and **TypeScript**.
+- ⚡ Exploring **Next.js** and modern full stack patterns.
+- 🔭 Working on personal projects with the **MERN stack**.
+- 🎨 Interested in **UI/UX design** and creating great user experiences.
+- 🤝 Actively seeking **internship opportunities** — open to collaborate.
 - 📫 Reach me: anannasaha099@gmail.com
 
 ---
